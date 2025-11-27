@@ -1,0 +1,6 @@
+@DcaBots.Apis_HostAddress = http://localhost:5080
+
+GET {{DcaBots.Apis_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
